@@ -40,7 +40,7 @@ class PortfolioHeader extends HTMLElement {
             <div class="portfolio-menu">
                 <button class="portfolio-menu-toggle" type="button" aria-expanded="false"
                     aria-controls="portfolio-menu-panel">
-                    Portfolio pieces
+                    Portefølje
                 </button>
                 <nav class="portfolio-menu-panel" id="portfolio-menu-panel" aria-label="Portfolio pieces" aria-hidden="true" inert>
                     <h2>Portfolio pieces</h2>
@@ -49,7 +49,6 @@ class PortfolioHeader extends HTMLElement {
                         <li><a href="./portfolioPiecesDir/gradeAid.html">GradeAid</a></li>
                         <li><a href="./portfolioPiecesDir/fjordenesBådebyggeri.html">Fjordenes Bådebyggeri</a></li>
                         <li><a href="./portfolioPiecesDir/zealandStudiestart.html">Zealand Studiestart</a></li>
-                        <li><a href="./portfolioPiecesDir/zealandButterfly.html">Zealand Butterfly</a></li>
                         <li><a href="./portfolioPiecesDir/svampenBob.html">Svampen Bob</a></li>
                         <li><a href="./portfolioPiecesDir/nerfThis.html">Nerf This</a></li>
                         <li><a href="./portfolioPiecesDir/demonChicken.html">Demon Chicken</a></li>

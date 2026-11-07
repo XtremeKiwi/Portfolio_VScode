@@ -8,13 +8,13 @@ const workExperienceData =
     companyName: "Zealand Connected Starters",
     jobTitle: "Praktikant/ <br> Studentermedhjælper",
     date: "Jan 2026 - I dag",
-    jobDescription: "Skabe markedsføringsmateriale, grafisk design, fysiske produkter og hjælpe til med events"
+    jobDescription: "Mine arbejdsopgaver sammen med Zealand Connected Starters indebære for det meste mine færdigheder lært under min uddannelse på Multimediedesign. Jeg står for at producere fysisk markedsføringsmateriale som posters og andre trykte medier, grafisk design og guide interessede elever i entreprenørskab."
     },
     {
     companyName: "MakerSpace Zealand",
     jobTitle: "Studentermedhjælper",
     date: "Nov 2024 - Jan 2026",
-    jobDescription: "Hjælpe medstuderende med deres projekter, f.eks. 3D print, laser cutting, tøj design og mere."
+    jobDescription: "Igennem min tid i Makerspace Køge, har jeg stået til ansvar for at forstå og vedligeholde diverse maskiner, der bruges til at lave prototyper til mine medstuderende. Maskinener er b.la. laserskærer, 3D printere, varmepressere og meget andet. Jeg har også stået til ansvar, for at have en god forståelse af diverse software pakker, og guide mine medstuderende i hvordan de kan udnytte dem til at skabe deres prototyper."
     },
     {
     companyName: "Dysphoria Designs",
@@ -22,20 +22,17 @@ const workExperienceData =
     date: "Nov 2023 - I dag (On and off)",
     jobDescription: "Mit eget hobby firma hvor jeg designer og producere diverse små gadgets i form af smykker, \n" +
                     "hjemme-dekoration og miniature, der sælges enten som fysiske\n" +
-                    "produkter eller STL filer."
+                    "produkter eller STL filer. Indtil videre har jeg ikke gjort så meget med det, men det har skubbbede mig til at forbedre mine 3D færdigheder."
     },
     {
     companyName: "Guiness World Records Museum <br>" + "Ripley's Believe It Or Not Museum",
     jobTitle: "Lead",
     date: "Mar 2022 - Februar 2024",
-    jobDescription: "Ansvarlig for åbning/lukning af museerne, salg af billetter og detailprodukter,\n" +
-                        "mersalg, generelt holde museerne i stand, og optræning af nye kollegaer."
+    jobDescription: "Hos Guiness or Ripleys stod jeg til ansvar for god kundeservice, upselling, og vedligeholdelese af museerne. Som lead har jeg været med til at optræne nye kollegaer, være åbne/lukke ansvarlig og konflikthåndtering. Jeg lavede hjemmedekoration at vores udstillinger I form at 3D print til salg i vores detailbutik, dog blev dette desværre ikke til noget."
     },
     {
     companyName: "Nevermind Gay Nightclub",
     jobTitle: "All-round/Lead",
     date: "Dec 2018 - Mar 2022",
-    jobDescription: "Bartender - Servere drinks <br>" +
-                    "Garderobe medarbejder - Holde styr på overtøj og andet påklædning <br>" +
-                    "Afrydder - Tage glas og flasker fra borde"
+    jobDescription: "Min tid som Lead på Nevermind, havde jeg mange forskellige arbejdsområder. Jeg har i langt størstedelen af tiden været bartender, men har også været en all-rounder, som afrydder, værtinde og garderobemedarbejder, alt afhængig af hvad der var behov for den givne aften."
     }]

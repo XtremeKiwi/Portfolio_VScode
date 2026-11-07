@@ -58,7 +58,6 @@ portfolio-piece-header {
     top: 1rem;
     right: 1rem;
     z-index: 1001;
-    border: 2px solid var(--white);
     border-radius: 2rem;
     padding: 0.75rem 1rem;
     background: linear-gradient(var(--teal), var(--light-purple));
@@ -68,6 +67,7 @@ portfolio-piece-header {
     cursor: pointer;
     box-shadow: 0 0 12px var(--black-grey);
     transition: box-shadow 0.2s, transform 0.2s;
+    border-style: none;
 }
 .portfolio-menu-toggle:hover,
 .portfolio-menu-toggle:focus-visible {

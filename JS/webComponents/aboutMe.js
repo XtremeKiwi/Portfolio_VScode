@@ -38,11 +38,12 @@ class AboutMe extends HTMLElement {
                     <div class="about-me-skill-example programming">
                         <h3>Programmering</h3>
                         <ul>
-                            <li>HTML</li>
-                            <li>CSS</li>
-                            <li>JavaScript</li>
+                            <li>HTML/CSS</li>
+                            <li>JavaScript/Type</li>
                             <li>Vue.JS</li>
                             <li>Git</li>
+                            <li>SQL</li>
+                            <li>Postman</li>
                         </ul>
                     </div>
 
