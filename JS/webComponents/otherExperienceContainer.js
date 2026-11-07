@@ -9,7 +9,6 @@ class OtherExperienceContainer extends HTMLElement {
                             <h3>Zenva</h3>
                             <p>Ud over min tid som studerende på Zealand Køge og Roskilde, har jeg også taget kurser inden for
                                 programming, shaders og 3D grafik.</p>
-                            <p>Det skal dog siges, at disse kurser var meget overfladiske, men en god introduktion til diverse emner.</p>
                         </div>
                         <a href="courses.html"><button>Zenva beviser</button></a>
                     </div>

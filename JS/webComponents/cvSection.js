@@ -15,14 +15,14 @@ class CvSection extends HTMLElement {
                             <h2>Nogle fakta om mig</h2>
                             <div class="fact-list">
                                 <ul class="fact-list-items">
-                                    <li>Jeg er selvlært 3D kunstner/designer</li>
-                                    <li>Jeg har lavet nogle simple små spil i Unity og Godot</li>
-                                    <li>Min mest dyrebare egendel er min Custom Gibson Flying V guitar</li>
-                                    <li>Jeg syntes den bedste film til dato, er den originale Alien</li>
-                                    <li>Jeg eksperimentere med at køre LLM modeller lokalt</li>
-                                    <li>Jeg er den stolte ejer af 3, 3D printere</li>
-                                    <li>Heavy Metal og Hård elektronisk musik er mine ynglings genre</li>
-                                    <li>Jeg skal have mindst to kopper sort kaffe om morgenen</li>
+                                    <li>Som person er jeg meget nysgerrig og elsker at lære noget nyt, specielt inden for programmering og kunstverdenen</li>
+                                    <li>Jeg syntes det kunne have været sjovt at lave nogle simple spil i Unity og Godot, endte med at blive meget fanget af det.</li>
+                                    <li>Min mest dyrebare egendel, er min Custom Gibson Flying V guitar, og har fået tilføjet et Roland Seaboard til instrument samlingen</li>
+                                    <li>Jeg syntes den bedste film til dato, er den originale Alien, det kan ikke diskuteres.</li>
+                                    <li>Jeg eksperimentere med at køre LLM modeller lokalt, da AI er et utroligt brugbart værktøj, men er varsom om at bruge techgiganterne.</li>
+                                    <li>Man er den stolte ejer af 3, 3D printere, efterhånden består jeg nok af 50% mikroplast.</li>
+                                    <li>Heavy Metal og Hård elektronisk musik er mine ynglings genre, dog elsker jeg alle former for musik, specielt når det bliver eksperimenterende.</li>
+                                    <li>Som minimum skal der indtages 2 kopper kaffe om morgenen, ellers bliver det en lang dag.</li>
                                 </ul>
                             </div>
                         </div>

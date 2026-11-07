@@ -3,7 +3,7 @@ const workExperienceData =
         companyName: "Squid Digital",
         jobTitle: "",
         date: "Jun 2026 - I dag",
-        jobDescription: " Mit eget hobby firma, hvor jeg designer og udvikler hjemmesider til SMBs, Ud over det laver jeg også grafisk design, markedsføringsmateriale og 3D modeller/animationer til virksomheder. Klik her for at se: <a href=\https://squiddigital.dk/\" target=\"_blank\">Squid Digital</a>"
+        jobDescription: " Mit eget hobby firma, hvor jeg designer og udvikler hjemmesider til SMBs ved brug af CMS systemer. Ud over det laver jeg også grafisk design, markedsføringsmateriale og 3D modeller/animationer til virksomheder. Det skal dog siges, at jeg ikke har formået at gøre særligt meget ud af det indtil videre. Klik her for at se: <a href=\https://squiddigital.dk/\" target=\"_blank\">Squid Digital</a>"
     },{
     companyName: "Zealand Connected Starters",
     jobTitle: "Praktikant/ <br> Studentermedhjælper",
@@ -22,17 +22,17 @@ const workExperienceData =
     date: "Nov 2023 - I dag (On and off)",
     jobDescription: "Mit eget hobby firma hvor jeg designer og producere diverse små gadgets i form af smykker, \n" +
                     "hjemme-dekoration og miniature, der sælges enten som fysiske\n" +
-                    "produkter eller STL filer. Indtil videre har jeg ikke gjort så meget med det, men det har skubbbede mig til at forbedre mine 3D færdigheder."
+                    "produkter eller STL filer. Jeg startede Dysphoria Designs for at skubbbede mig selv til at forbedre mine 3D færdigheder."
     },
     {
     companyName: "Guiness World Records Museum <br>" + "Ripley's Believe It Or Not Museum",
     jobTitle: "Lead",
     date: "Mar 2022 - Februar 2024",
-    jobDescription: "Hos Guiness or Ripleys stod jeg til ansvar for god kundeservice, upselling, og vedligeholdelese af museerne. Som lead har jeg været med til at optræne nye kollegaer, være åbne/lukke ansvarlig og konflikthåndtering. Jeg lavede hjemmedekoration at vores udstillinger I form at 3D print til salg i vores detailbutik, dog blev dette desværre ikke til noget."
+    jobDescription: "Hos Guiness or Ripleys stod jeg til ansvar for god kundeservice, upselling, og vedligeholdelese af museerne. Som lead har jeg været med til at optræne nye kollegaer, være åbne/lukke ansvarlig og konflikthåndtering. Jeg lavede desuden også hjemme-dekoration af vores udstillinger I form at 3D print til salg i vores detailbutik, dog blev dette desværre ikke til noget."
     },
     {
     companyName: "Nevermind Gay Nightclub",
     jobTitle: "All-round/Lead",
     date: "Dec 2018 - Mar 2022",
-    jobDescription: "Min tid som Lead på Nevermind, havde jeg mange forskellige arbejdsområder. Jeg har i langt størstedelen af tiden været bartender, men har også været en all-rounder, som afrydder, værtinde og garderobemedarbejder, alt afhængig af hvad der var behov for den givne aften."
+    jobDescription: "Min tid som Lead på Nevermind havde jeg mange forskellige arbejdsområder. Jeg har i langt størstedelen af tiden været bartender, men har også været en all-rounder, som afrydder, værtinde og garderobemedarbejder, alt afhængig af hvad der var behov for den givne aften."
     }]
