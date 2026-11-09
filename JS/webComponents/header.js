@@ -49,6 +49,7 @@ class PortfolioHeader extends HTMLElement {
                         <li><a href="./portfolioPiecesDir/gradeAid.html">GradeAid</a></li>
                         <li><a href="./portfolioPiecesDir/fjordenesBådebyggeri.html">Fjordenes Bådebyggeri</a></li>
                         <li><a href="./portfolioPiecesDir/zealandStudiestart.html">Zealand Studiestart</a></li>
+                        <li><a href="./portfolioPiecesDir/motionDesign.html">Motion Design</a></li>
                         <li><a href="./portfolioPiecesDir/svampenBob.html">Svampen Bob</a></li>
                         <li><a href="./portfolioPiecesDir/nerfThis.html">Nerf This</a></li>
                         <li><a href="./portfolioPiecesDir/demonChicken.html">Demon Chicken</a></li>

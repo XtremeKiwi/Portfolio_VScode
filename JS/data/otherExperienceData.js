@@ -2,7 +2,7 @@ const otherExperienceData =
     [   {
         experienceTitle:"GameDev kurser i Unity og Godot",
         date:"On and off de sidste to år",
-        jobDescription:"Jeg besluttede mig for at købte diverse online kurser fra GameDevTV og Zenva, da jeg har en interesse indenfor spiludvikling, og i det omfang har lavet nogle små spil. Det er ikke noget jeg har gjort så meget ud af, men har fået en stor kærlighed for 'gamification'."
+        jobDescription:"Jeg besluttede mig for at købe diverse online kurser fra GameDevTV og Zenva, da jeg har en interesse indenfor spiludvikling, og i det omfang har lavet nogle små spil. Det er ikke noget jeg har gjort så meget ud af, men har fået en stor kærlighed for 'gamification'."
     },
     {
         experienceTitle:"1 år på Finansøkonom uddannelse",

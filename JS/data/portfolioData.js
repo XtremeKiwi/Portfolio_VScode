@@ -23,6 +23,12 @@ const portfolioPiece1 = [{
 
 // 3D //
 const portfolioPiece2 = [{
+    name: 'Motion Design',
+    img: 'img/portfolioImgs/motionDesign/Magic Cube Thumbnail.webp',
+    alt: 'Motion Design',
+    href: 'portfolioPiecesDir/motionDesign.html'
+    },
+    {
     name: 'Svampen Bob',
     img: 'img/portfolioImgs/svampenBob/Svampebob_render_final_1.webp',
     alt: 'Svampen Bob',
