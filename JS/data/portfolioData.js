@@ -1,5 +1,10 @@
 //UI %% Webdev //
 const portfolioPiece1 = [{
+    name: 'Squid Digital',
+    img: 'img/portfolioImgs/squidDigital/Squid Digital Thumbnail.webp',
+    alt: 'Squid Digital',
+    href: 'portfolioPiecesDir/squidDigital.html'
+    },{
     name: 'Homoware',
     img: 'img/portfolioImgs/Homoware/Homoware portfolio hero.png',
     alt: 'Homoware',
