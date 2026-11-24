@@ -46,6 +46,7 @@ class PortfolioHeader extends HTMLElement {
                     <h2>Portfolio pieces</h2>
                     <ul>
                         <li><a href="./portfolioPiecesDir/squidDigital.html">Squid Digital</a></li>
+                        <li><a href="./portfolioPiecesDir/frontendGame.html">Frontend game</a></li>
                         <li><a href="./portfolioPiecesDir/homoware.html">Homoware</a></li>
                         <li><a href="./portfolioPiecesDir/gradeAid.html">GradeAid</a></li>
                         <li><a href="./portfolioPiecesDir/fjordenesBådebyggeri.html">Fjordenes Bådebyggeri</a></li>
@@ -58,6 +59,7 @@ class PortfolioHeader extends HTMLElement {
                         <li><a href="./portfolioPiecesDir/hjemmeDecoration.html">Hjemme Dekoration og Smykker</a></li>
                         <li><a href="./portfolioPiecesDir/dysphoriaMiniaturesSTLs.html">Dysphoria Miniatures STLs</a></li>
                         <li><a href="./portfolioPiecesDir/dysphoriaMiniatures.html">Dysphoria Miniatures</a></li>
+                        
                     </ul>
                 </nav>
             </div>

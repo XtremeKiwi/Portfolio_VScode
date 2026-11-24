@@ -26,11 +26,13 @@ class PortfolioPieceHeader extends HTMLElement {
                     aria-hidden="true" inert>
                     <h2>Portfolio pieces</h2>
                     <ul>
+                        <li><a href="${portfolioPrefix}squidDigital.html">Squid Digital</a></li>
+                        <li><a href="${portfolioPrefix}frontendGame.html">Frontend game</a></li>
                         <li><a href="${portfolioPrefix}homoware.html">Homoware</a></li>
                         <li><a href="${portfolioPrefix}gradeAid.html">GradeAid</a></li>
                         <li><a href="${portfolioPrefix}fjordenesBådebyggeri.html">Fjordenes Bådebyggeri</a></li>
                         <li><a href="${portfolioPrefix}zealandStudiestart.html">Zealand Studiestart</a></li>
-                        <li><a href="${portfolioPrefix}zealandButterfly.html">Zealand Butterfly</a></li>
+                        <li><a href="${portfolioPrefix}motionDesign.html">Motion Design</a></li>
                         <li><a href="${portfolioPrefix}svampenBob.html">Svampen Bob</a></li>
                         <li><a href="${portfolioPrefix}nerfThis.html">Nerf This</a></li>
                         <li><a href="${portfolioPrefix}demonChicken.html">Demon Chicken</a></li>

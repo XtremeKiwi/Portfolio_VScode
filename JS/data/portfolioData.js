@@ -5,6 +5,11 @@ const portfolioPiece1 = [{
     alt: 'Squid Digital',
     href: 'portfolioPiecesDir/squidDigital.html'
     },{
+    name: 'Frontend game',
+    img: 'img/portfolioImgs/frontendGame/Screenshot 2026-11-24 205035.png',
+    alt: 'Frontend game',
+    href: 'portfolioPiecesDir/frontendGame.html'
+    },{
     name: 'Homoware',
     img: 'img/portfolioImgs/Homoware/Homoware portfolio hero.png',
     alt: 'Homoware',

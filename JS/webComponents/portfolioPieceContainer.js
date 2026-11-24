@@ -8,7 +8,7 @@ class PortfolioPieceContainer extends HTMLElement {
                         <span class="portfolio-wrapper-progress-fill"></span>
                     </div>
                     <div class="UI-webdev">
-                        <h3>Web Design</h3>
+                        <h3>Webudvikling / Design</h3>
                         <div class="portfolio-grid1">
                             <div class="portfolio-piece"></div>
                         </div>
@@ -21,7 +21,7 @@ class PortfolioPieceContainer extends HTMLElement {
                         <span class="portfolio-wrapper-progress-fill"></span>
                     </div>
                     <div class="threedee">
-                        <h3>3D</h3>
+                        <h3>3D Design</h3>
                         <div class="portfolio-grid2">
                             <div class="portfolio-piece"></div>
                         </div>
