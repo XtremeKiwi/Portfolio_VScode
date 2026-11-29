@@ -20,11 +20,11 @@ class PortfolioPieceHeader extends HTMLElement {
             <div class="portfolio-menu">
                 <button class="portfolio-menu-toggle" type="button" aria-expanded="false"
                     aria-controls="portfolio-piece-menu-panel">
-                    Portfolio pieces
+                    Portefølje
                 </button>
                 <nav class="portfolio-menu-panel" id="portfolio-piece-menu-panel" aria-label="Portfolio pieces"
                     aria-hidden="true" inert>
-                    <h2>Portfolio pieces</h2>
+                    <h2>Portefølje</h2>
                     <ul>
                         <li><a href="${portfolioPrefix}squidDigital.html">Squid Digital</a></li>
                         <li><a href="${portfolioPrefix}frontendGame.html">Frontend game</a></li>

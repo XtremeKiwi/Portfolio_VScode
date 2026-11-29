@@ -18,7 +18,7 @@ class PortfolioHeader extends HTMLElement {
                 </div>
                 <div class="portfolio-downloads">
                     <div class="download-wrapper">
-                        <a class="downloads" href="./PDFs/Kiwi CV.pdf" download>
+                        <a class="downloads" href="./PDFs/Kiwi Mai CV.pdf" download>
                             <img src="./img/file-arrow-down-solid-full.svg" alt="pil icon">
                         </a>
                         <p>Kiwi CV</p>
@@ -43,7 +43,7 @@ class PortfolioHeader extends HTMLElement {
                     Portefølje
                 </button>
                 <nav class="portfolio-menu-panel" id="portfolio-menu-panel" aria-label="Portfolio pieces" aria-hidden="true" inert>
-                    <h2>Portfolio pieces</h2>
+                    <h2>Portefølje</h2>
                     <ul>
                         <li><a href="./portfolioPiecesDir/squidDigital.html">Squid Digital</a></li>
                         <li><a href="./portfolioPiecesDir/frontendGame.html">Frontend game</a></li>
