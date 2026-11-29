@@ -242,7 +242,7 @@ portfolio-piece-header {
 }
 
 .downloads-squid img {
-    border-radius: 50%;
+    filter: brightness(0) invert(1);
 }
 
 .downloads:hover {
