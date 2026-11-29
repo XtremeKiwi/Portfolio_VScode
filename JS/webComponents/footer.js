@@ -2,16 +2,14 @@ class PortfolioFooter extends HTMLElement {
     connectedCallback() {
         this.innerHTML = `
             <footer class="footer">
-                <marquee width="100%" direction="left" height="100%" scrollamount="8" class="marquee-footer">
-                    <div class="footer-text">
-                        <h1>Kontakt mig! &emsp;</h1>
-                        <h1>{ KIWI-MAI }&emsp;</h1>
-                        <section>
-                            <h2>KiwiMai@protonmail.com </h2>
-                            <h2>+45 22 97 84 84</h2>
-                        </section>
-                    </div>
-                </marquee>
+                <div class="footer-text">
+                    <h2>Kontakt mig</h2>
+                    <p class="footer-brand">{ KIWI-MAI }</p>
+                    <section aria-label="Contact details">
+                        <h2><a href="mailto:KiwiMai@protonmail.com">KiwiMai@protonmail.com</a></h2>
+                        <h2><a href="tel:+4522978484">+45 22 97 84 84</a></h2>
+                    </section>
+                </div>
             </footer>
         `;
     }

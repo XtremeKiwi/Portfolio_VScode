@@ -4,33 +4,27 @@ class PortfolioHeader extends HTMLElement {
             <header class="header">
                 <div class="title-and-contact">
                     <h1 id="header-title" class="header-name">{ KIWI-MAI }</h1>
-                    <div>
-                        <a class="contact-info" href="mailto:KiwiMai@protonmail.com">
-                            <marquee class="marquee-info" direction="left" height="100%" scrollamount="4">
-                                KiwiMai@protonmail.com &emsp;&emsp;&emsp; +45 22 97 84 84
-                            </marquee>
-                            <div class="contact-tooltip">
-                                <span>KiwiMai@protonmail.com</span>
-                                <span>+45 22 97 84 84</span>
-                            </div>
-                        </a>
+                    <div class="contact-info">
+                        <a href="mailto:KiwiMai@protonmail.com">KiwiMai@protonmail.com</a>
+                        <a href="tel:+4522978484">+45 22 97 84 84</a>
                     </div>
                 </div>
+                <img class="header-mascot" src="./img/kiwiIcon.png" alt="">
                 <div class="portfolio-downloads">
                     <div class="download-wrapper">
-                        <a class="downloads" href="./PDFs/Kiwi Mai CV.pdf" download>
-                            <img src="./img/file-arrow-down-solid-full.svg" alt="pil icon">
+                        <a class="downloads" href="./PDFs/Kiwi Mai CV.pdf" download aria-label="Download Kiwi Mai's CV">
+                            <img src="./img/file-arrow-down-solid-full.svg" alt="">
                         </a>
                         <p>Kiwi CV</p>
                     </div>
                     <div class="download-wrapper">
-                        <a class="downloads" href="./PDFs/Eksamensbevis Multimediedesigner Kiwi.pdf" download>
-                            <img src="./img/graduation-cap-solid-full.svg" alt="Graduation cap icon">
+                        <a class="downloads" href="./PDFs/Eksamensbevis Multimediedesigner Kiwi.pdf" download aria-label="Download multimedia design diploma">
+                            <img src="./img/graduation-cap-solid-full.svg" alt="">
                         </a>
                         <p>Eksamensbevis</p>
                     </div>
                     <div class="download-wrapper">
-                        <a class="downloads-squid" href="https://squiddigital.dk/" target="_blank">
+                        <a class="downloads-squid" href="https://squiddigital.dk/" target="_blank" rel="noopener noreferrer" aria-label="Visit Squid Digital">
                             <img src="./img/Mascot 1@4x.webp" alt="Squid Digital Logo">
                         </a>
                         <p>Squid Digital</p>

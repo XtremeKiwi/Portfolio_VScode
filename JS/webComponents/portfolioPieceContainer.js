@@ -8,7 +8,7 @@ class PortfolioPieceContainer extends HTMLElement {
                         <span class="portfolio-wrapper-progress-fill"></span>
                     </div>
                     <div class="UI-webdev">
-                        <h3>Webudvikling / Design</h3>
+                        <h2>Webudvikling / Design</h2>
                         <div class="portfolio-grid1">
                             <div class="portfolio-piece"></div>
                         </div>
@@ -21,7 +21,7 @@ class PortfolioPieceContainer extends HTMLElement {
                         <span class="portfolio-wrapper-progress-fill"></span>
                     </div>
                     <div class="threedee">
-                        <h3>3D Design</h3>
+                        <h2>3D Design</h2>
                         <div class="portfolio-grid2">
                             <div class="portfolio-piece"></div>
                         </div>
@@ -35,7 +35,7 @@ class PortfolioPieceContainer extends HTMLElement {
                         <span class="portfolio-wrapper-progress-fill"></span>
                     </div>
                     <div class="graphic-design">
-                        <h3>Fysiske produkter & STLs</h3>
+                        <h2>Fysiske produkter & STLs</h2>
                         <div class="portfolio-grid3">
                             <div class="portfolio-piece"></div>
                         </div>
@@ -48,7 +48,7 @@ class PortfolioPieceContainer extends HTMLElement {
                         <span class="portfolio-wrapper-progress-fill"></span>
                     </div>
                     <div class="concept-art">
-                        <h3>Koncept kunst</h3>
+                        <h2>Koncept kunst</h2>
                         <div class="portfolio-grid4">
                             <div class="portfolio-piece"></div>
                         </div>
