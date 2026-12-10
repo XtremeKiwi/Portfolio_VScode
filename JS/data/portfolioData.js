@@ -34,7 +34,7 @@ const portfolioPiece1 = [{
 // 3D //
 const portfolioPiece2 = [{
     name: 'Motion Design',
-    img: 'img/portfolioImgs/motionDesign/Magic Cube Thumbnail.webp',
+    img: 'img/portfolioImgs/motionDesign/DonutScreenshot.png',
     alt: 'Motion Design',
     href: 'portfolioPiecesDir/motionDesign.html'
     },

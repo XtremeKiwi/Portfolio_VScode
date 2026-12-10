@@ -435,9 +435,24 @@ portfolio-piece-header {
 }
 
 .about-me-container {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
     padding: 3rem 1.5rem;
-    border-block: 1px solid var(--line);
+    border:solid var(--line);
+    border-width: 2px 0;
     background: rgb(18 21 23 / 68%);
+}
+
+.about-me-background-video {
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.2;
+    pointer-events: none;
 }
 
 .about-me-wrapper,
@@ -462,7 +477,7 @@ portfolio-piece-header {
 
 .about-me-skills {
     display: grid;
-    grid-template-columns: 180px minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1fr);
     align-items: start;
     gap: 1.5rem;
     padding: 1.5rem;
@@ -470,21 +485,47 @@ portfolio-piece-header {
     border-radius: var(--radius);
     background: var(--surface);
     box-shadow: var(--shadow);
+    animation: about-me-enter-from-right 750ms cubic-bezier(0.2, 0.7, 0.2, 1) 160ms both;
 }
 
 .about-me-image-container {
     display: flex;
     justify-content: center;
-    align-self: center;
+    margin: 0 auto 2rem;
+    animation: about-me-enter-from-left 750ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
 }
 
 .about-me-image {
-    width: 160px;
-    height: 160px;
+    width: clamp(180px, 30vw, 260px);
+    height: clamp(180px, 30vw, 260px);
     border: 3px solid var(--teal);
     border-radius: 50%;
     background: var(--dark-grey);
     object-fit: cover;
+}
+
+@keyframes about-me-enter-from-left {
+    from {
+        opacity: 0;
+        transform: translateX(-36px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes about-me-enter-from-right {
+    from {
+        opacity: 0;
+        transform: translateX(36px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
 }
 
 .about-me-skill-example {
@@ -734,6 +775,16 @@ portfolio-piece-header {
     flex: 0 0 auto;
 }
 
+.recommendation > a {
+    display: block;
+    flex: 0 0 140px;
+}
+
+.recommendation button {
+    width: 100%;
+    white-space: nowrap;
+}
+
 .other-experience-container {
     display: grid;
     grid-template-columns: minmax(240px, 0.8fr) minmax(0, 1.6fr);
@@ -794,19 +845,22 @@ portfolio-piece-header {
 }
 
 .SoMe-container img {
-    width: 48px;
-    height: 48px;
-    padding: 0.65rem;
-    border: 1px solid var(--line);
-    border-radius: 12px;
-    background: var(--dark-grey);
+    width: 56px;
+    height: 56px;
+    padding: 11px;
+    border: 2px solid #55d9b7;
+    border-radius: 50%;
+    background-color: var(--teal);
+    box-shadow: 0 4px 14px rgb(23 184 144 / 28%);
     object-fit: contain;
-    transition: border-color 160ms ease, transform 160ms ease;
+    transition: border-color 160ms ease, background-color 160ms ease, box-shadow 160ms ease, transform 160ms ease;
 }
 
 .SoMe-links a:hover img {
     transform: translateY(-2px);
-    border-color: var(--teal);
+    border-color: #9af0d7;
+    background-color: #55d9b7;
+    box-shadow: 0 7px 18px rgb(23 184 144 / 38%);
 }
 
 .footer {
@@ -896,10 +950,6 @@ portfolio-piece-header {
         justify-content: center;
     }
 
-    .about-me-skills {
-        grid-template-columns: 150px minmax(0, 1fr);
-    }
-
     .cv-and-fact-container {
         grid-template-columns: minmax(0, 1fr);
     }
@@ -957,7 +1007,6 @@ portfolio-piece-header {
     }
 
     .about-me-skills {
-        grid-template-columns: minmax(0, 1fr);
         gap: 1.25rem;
         padding: 1.1rem;
     }
@@ -996,6 +1045,11 @@ portfolio-piece-header {
         width: 100%;
     }
 
+    .recommendation > a {
+        width: 100%;
+        flex-basis: auto;
+    }
+
     .SoMe-container {
         gap: 1.5rem;
         padding-inline: 1rem;
@@ -1010,10 +1064,6 @@ portfolio-piece-header {
 }
 
 @media (max-width: 400px) {
-    .about-me-skills {
-        grid-template-columns: minmax(0, 1fr);
-    }
-
     .about-me-skill-groups {
         grid-template-columns: minmax(0, 1fr);
     }
