@@ -1,7 +1,7 @@
 //UI %% Webdev //
 const portfolioPiece1 = [{
     name: 'Squid Digital',
-    img: 'img/portfolioImgs/squidDigital/Squid Digital Thumbnail.webp',
+    img: 'img/portfolioImgs/squidDigital/SquidDigitalThumbnail2.webp',
     alt: 'Squid Digital',
     href: 'portfolioPiecesDir/squidDigital.html'
     },{
@@ -11,22 +11,22 @@ const portfolioPiece1 = [{
     href: 'portfolioPiecesDir/frontendGame.html'
     },{
     name: 'Homoware',
-    img: 'img/portfolioImgs/Homoware/Homoware portfolio hero.png',
+    img: 'img/portfolioImgs/Homoware/HomowareThumbnail2.webp',
     alt: 'Homoware',
     href: 'portfolioPiecesDir/homoware.html'
     },{
     name: 'GradeAid',
-    img: 'img/portfolioImgs/gradeAid/GradeAid thumbnail 6.png',
+    img: 'img/portfolioImgs/gradeAid/gradeAidThumbnail2.webp',
     alt: 'GradeAid',
     href: 'portfolioPiecesDir/gradeAid.html'
     },{
     name: 'Fjordenes Bådebyggeri',
-    img: 'img/portfolioImgs/fjordenesBådebyggeri/Fjordenes bådebyggeri banner 2.png',
+    img: 'img/portfolioImgs/fjordenesBådebyggeri/FjordenesBådebyggeriThumbnail2.webp',
     alt: 'Fjordenes bådebyggeri',
     href: 'portfolioPiecesDir/fjordenesBådebyggeri.html'
     },{
     name: 'Zealand Projekter',
-    img: 'img/portfolioImgs/zealandButterfly/Zealand Studiestart hero.png',
+    img: 'img/portfolioImgs/zealandStudiestart/ZealandStudiestartThumbnail2.webp',
     alt: 'Zealand Projekter',
     href: 'portfolioPiecesDir/zealandStudiestart.html'
     }]

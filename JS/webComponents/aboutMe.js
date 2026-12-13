@@ -30,10 +30,12 @@ const skillGroups = [
             { name: "Vue.JS", level: 3 },
             { name: "Node.JS", level: 3 },
             { name: "Express.JS", level: 3 },
+            { name: "Sequelize.JS", level: 3 },
             { name: "Git", level: 4 },
             { name: "SQL", level: 3 },
             { name: "HTTP", level: 4 },
-            { name: "GDScript", level: 2 }
+            { name: "GDScript", level: 2 },
+            { name: "Azure", level: 2 }
         ]
     },
     {
@@ -42,7 +44,8 @@ const skillGroups = [
             { name: "Mixcraft 9 (D.A.W)", level: 4 },
             { name: "Chitubox", level: 5 },
             { name: "WordPress", level: 4 },
-            { name: "Figma", level: 4 }
+            { name: "Figma", level: 4 },
+            { name: "Davinci Resolve", level: 2 }
         ]
     }
 ];
