@@ -347,7 +347,8 @@ portfolio-piece-header {
 
 .portfolio-wrapper {
     min-width: 0;
-    overflow: hidden;
+    max-height: 1120px;
+    overflow-y: auto;
     border: 1px solid var(--line);
     border-radius: var(--radius);
     background: var(--surface);
@@ -359,6 +360,9 @@ portfolio-piece-header {
 }
 
 .portfolio-wrapper h2 {
+    position: sticky;
+    top: 0;
+    z-index: 1;
     width: 100%;
     padding: 1rem 1.25rem;
     margin: 0;
@@ -432,6 +436,25 @@ portfolio-piece-header {
     font-weight: 700;
     line-height: 1.35;
     text-align: right;
+}
+
+@media (min-width: 901px) {
+    .portfolio-wrapper {
+        max-height: 600px;
+    }
+
+    .portfolio-grid1,
+    .portfolio-grid2,
+    .portfolio-grid3,
+    .portfolio-grid4 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (min-width: 501px) and (max-width: 640px) {
+    .portfolio-wrapper {
+        max-height: 600px;
+    }
 }
 
 .about-me-container {
@@ -976,13 +999,26 @@ portfolio-piece-header {
 
     .portfolio-downloads {
         width: 100%;
-        justify-content: space-between;
-        gap: 0.35rem;
+        max-width: 340px;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        justify-items: center;
+        justify-content: center;
+        gap: 1rem 0.75rem;
     }
 
     .download-wrapper {
         min-width: 0;
+        width: 100%;
         font-size: 0.8rem;
+        text-align: center;
+    }
+
+    .download-wrapper p {
+        width: 100%;
+        max-width: none;
+        line-height: 1.25;
+        text-wrap: balance;
     }
 
     .title-and-contact .header-name {

@@ -61,6 +61,21 @@ const portfolioPiece2 = [{
     img: 'img/portfolioImgs/beholder/Render test 2.webp',
     alt: 'Beholder',
     href: 'portfolioPiecesDir/beholder.html'
+},{
+    name: 'Sister Of Battle',
+    img: 'img/portfolioImgs/sisterOfBattle/render test 9.webp',
+    alt: 'Sister of Battle',
+    href: 'portfolioPiecesDir/sisterOfBattle.html'
+},{
+    name: 'Demon Prince',
+    img: 'img/portfolioImgs/demonPrince/Pose 2.webp',
+    alt: 'Demon Prince',
+    href: 'portfolioPiecesDir/demonPrince.html'
+},{
+    name: 'Bruce the Hammerhead',
+    img: 'img/portfolioImgs/hammerhead/kiwi-mai-shark-drama-5-elementor-io-optimized.webp',
+    alt: 'Bruce the Hammerhead',
+    href: 'portfolioPiecesDir/hammerhead.html'
 }]
 
 //Fysiske produkter//

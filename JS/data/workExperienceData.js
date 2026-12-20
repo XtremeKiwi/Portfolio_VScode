@@ -22,7 +22,7 @@ const workExperienceData =
     date: "Nov 2023 - I dag (On and off)",
     jobDescription: "Mit eget hobby firma hvor jeg designer og producere diverse små gadgets i form af smykker, \n" +
                     "hjemme-dekoration og miniature, der sælges enten som fysiske\n" +
-                    "produkter eller STL filer. Jeg startede Dysphoria Designs for at skubbbede mig selv til at forbedre mine 3D færdigheder."
+                    "produkter eller STL filer. Jeg startede Dysphoria Designs for at skubbbede mig selv til at forbedre mine 3D færdigheder. Klik her for at se: <a href=\https://dysphoriadesigns.dk/\" target=\"_blank\">Dysphoria Designs</a>"
     },
     {
     companyName: "Guiness World Records Museum <br>" + "Ripley's Believe It Or Not Museum",

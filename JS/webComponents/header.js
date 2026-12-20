@@ -29,6 +29,12 @@ class PortfolioHeader extends HTMLElement {
                         </a>
                         <p>Squid Digital</p>
                     </div>
+                    <div class="download-wrapper">
+                        <a class="downloads-squid" href="https://dysphoriadesigns.dk/" target="_blank" rel="noopener noreferrer" aria-label="Visit Squid Digital">
+                            <img src="./img/Dysphoria Logo White.png" alt="Dysphoria Designs Logo">
+                        </a>
+                        <p>Dysphoria (WIP)</p>
+                    </div>
                 </div>
             </header>
             <div class="portfolio-menu">
