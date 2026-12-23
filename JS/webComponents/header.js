@@ -56,6 +56,9 @@ class PortfolioHeader extends HTMLElement {
                         <li><a href="./portfolioPiecesDir/nerfThis.html">Nerf This</a></li>
                         <li><a href="./portfolioPiecesDir/demonChicken.html">Demon Chicken</a></li>
                         <li><a href="./portfolioPiecesDir/beholder.html">Beholder</a></li>
+                        <li><a href="./portfolioPiecesDir/sisterOfBattle.html">Sister Of Battle</a></li>
+                        <li><a href="./portfolioPiecesDir/demonPrince.html">Demon Prince</a></li>
+                        <li><a href="./portfolioPiecesDir/hammerhead.html">Bruce the Hammerhead</a></li>
                         <li><a href="./portfolioPiecesDir/hjemmeDecoration.html">Hjemme Dekoration og Smykker</a></li>
                         <li><a href="./portfolioPiecesDir/dysphoriaMiniaturesSTLs.html">Dysphoria Miniatures STLs</a></li>
                         <li><a href="./portfolioPiecesDir/dysphoriaMiniatures.html">Dysphoria Miniatures</a></li>
