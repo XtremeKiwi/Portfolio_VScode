@@ -186,10 +186,10 @@ portfolio-footer {
     height: 100vh;
     height: 100dvh;
     overflow-y: auto;
-    padding: 5.5rem 1.5rem 2rem;
+    padding: 4.75rem 1.5rem 2rem;
     border-left: 1px solid var(--line);
     background-color: var(--black);
-    background-image: url("../img/gplay.png");
+    background-image: linear-gradient(rgb(18 21 23 / 72%), rgb(18 21 23 / 72%)), url("../img/batthern.png");
     box-shadow: -12px 0 32px rgb(0 0 0 / 35%);
     transform: translateX(100%);
     visibility: hidden;
@@ -347,7 +347,7 @@ portfolio-footer {
 .footer {
     border-top: 2px solid var(--teal);
     background-color: var(--black);
-    background-image: url("../img/gplay.png");
+    background-image: linear-gradient(rgb(18 21 23 / 72%), rgb(18 21 23 / 72%)), url("../img/batthern.png");
 }
 
 .footer-text {

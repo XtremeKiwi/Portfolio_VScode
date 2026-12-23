@@ -59,4 +59,18 @@ customElements.whenDefined("portfolio-piece-container").then(() => {
     document.querySelector(".portfolio-grid2").innerHTML = pieceHTML2;
     document.querySelector(".portfolio-grid3").innerHTML = pieceHTML3;
     document.querySelector(".portfolio-grid4").innerHTML = pieceHTML4;
+
+    const updateGalleryScrollHints = () => {
+        document.querySelectorAll(".portfolio-secondary-gallery").forEach((gallery) => {
+            const grid = gallery.querySelector(".portfolio-grid2, .portfolio-grid3, .portfolio-grid4");
+            const hint = gallery.querySelector(".portfolio-scroll-hint");
+            const scrollbarGutter = Math.max(0, grid.getBoundingClientRect().width - grid.clientWidth);
+
+            hint.style.setProperty("--gallery-scrollbar-gutter", `${scrollbarGutter}px`);
+            gallery.classList.toggle("has-more", grid.scrollHeight > grid.clientHeight);
+        });
+    };
+
+    updateGalleryScrollHints();
+    window.addEventListener("resize", updateGalleryScrollHints, { passive: true });
 });

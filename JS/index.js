@@ -1,7 +1,7 @@
 const revealTargets = [
     ".header .title-and-contact",
     ".header .portfolio-downloads",
-    ".portfolio-container > about-me",
+    ".portfolio-hero > about-me",
     ".portfolio-wrapper",
     ".cv-container",
     ".fact-wrapper",
