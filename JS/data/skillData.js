@@ -45,7 +45,7 @@ export const skillGroups = [
             { name: "Chitubox", level: 5 },
             { name: "WordPress", level: 4 },
             { name: "Figma", level: 4 },
-            { name: "Davinci Resolve", level: 2 }
+            { name: "DaVinci Resolve", level: 2 }
         ]
     }
 ];

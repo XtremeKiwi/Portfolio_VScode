@@ -15,14 +15,14 @@ class CvSection extends HTMLElement {
                             <h2>Nogle fakta om mig</h2>
                             <div class="fact-list">
                                 <ul class="fact-list-items">
-                                    <li>Som person er jeg meget nysgerrig og elsker at lære noget nyt, specielt inden for programmering og kunstverdenen</li>
-                                    <li>Jeg syntes det kunne have været sjovt at lave nogle simple spil i Unity og Godot, endte med at blive meget fanget af det.</li>
-                                    <li>Min mest dyrebare egendel, er min Custom Gibson Flying V guitar, og har fået tilføjet et Roland Seaboard til instrument samlingen</li>
-                                    <li>Jeg syntes den bedste film til dato, er den originale Alien, det kan ikke diskuteres.</li>
-                                    <li>Jeg eksperimentere med at køre LLM modeller lokalt, da AI er et utroligt brugbart værktøj, men er varsom om at bruge techgiganterne.</li>
-                                    <li>Man er den stolte ejer af 3, 3D printere, efterhånden består jeg nok af 50% mikroplast.</li>
-                                    <li>Heavy Metal og Hård elektronisk musik er mine ynglings genre, dog elsker jeg alle former for musik, specielt når det bliver eksperimenterende.</li>
-                                    <li>Som minimum skal der indtages 2 kopper kaffe om morgenen, ellers bliver det en lang dag.</li>
+                                    <li>Som person er jeg meget nysgerrig og elsker at lære noget nyt, især inden for programmering og kunstverdenen.</li>
+                                    <li>Jeg synes, det ville være sjovt at lave nogle simple spil i Unity og Godot, men endte med at blive helt opslugt af det.</li>
+                                    <li>Min mest dyrebare ejendel er min custom Gibson Flying V-guitar, og jeg har også tilføjet et Roland Seaboard til min instrumentsamling.</li>
+                                    <li>Jeg synes, den bedste film til dato er den originale 'Alien'; det kan ikke diskuteres.</li>
+                                    <li>Jeg eksperimenterer med at køre LLM-modeller lokalt, da AI er et utroligt brugbart værktøj, men jeg er forsigtig med at bruge teknologigiganterne.</li>
+                                    <li>Jeg ejer tre 3D-printere; efterhånden består jeg nok af 50 % mikroplast.</li>
+                                    <li>Heavy metal og hård elektronisk musik er mine yndlingsgenrer, men jeg elsker alle former for musik, især når den bliver eksperimenterende.</li>
+                                    <li>Som minimum skal jeg drikke to kopper kaffe om morgenen, ellers bliver det en lang dag.</li>
                                 </ul>
                             </div>
                         </div>

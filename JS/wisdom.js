@@ -23,7 +23,7 @@ const wisdomData = [
     'Mor er ikke sur, Mor er skuffet',
     'Det er potentielt en trold der træder på din bro',
     'Skru aldrig forstærkeren helt op på 11',
-    'Kældedyr må gerne være på sofaen',
+    'Kæledyr må gerne være på sofaen',
     'Warcraft 3 er det bedste spil EVER',
     'Kartoffel på pizza 👌',
     'Designer tøj er overvurderet',

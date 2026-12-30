@@ -7,7 +7,7 @@ const portfolioSkills = {
     ],
     threeD: [
         "Blender", "Substance Painter", "ZBrush", "Marvelous Designer",
-        "Premiere Pro", "After Effects", "Davinci Resolve"
+        "Premiere Pro", "After Effects", "DaVinci Resolve"
     ],
     products: ["Blender", "ZBrush", "Chitubox"],
     other: [
@@ -52,7 +52,7 @@ class PortfolioPieceContainer extends HTMLElement {
                         <div class="portfolio-section-description">
                             ${renderPortfolioSkills(portfolioSkills.threeD)}
                             <p>
-                                En blanding a diverse 3D projekter jeg har lavet igennem de sidste 3 år. For det meste har jeg fokuseret på Character Design, men er også begyndt at lave Motion Design.
+                                En blanding af forskellige 3D-projekter, jeg har lavet i løbet af de sidste tre år. For det meste har jeg fokuseret på character design, men er også begyndt at lave motion design.
                             </p>
                         </div>
                     </div>
