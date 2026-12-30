@@ -377,6 +377,7 @@ portfolio-piece-header {
 
 .portfolio-wrapper {
     min-width: 0;
+    padding-block: 4rem;
     border: 1px solid var(--line);
     border-radius: var(--radius);
     background: var(--surface);
@@ -406,7 +407,8 @@ portfolio-piece-header {
 .portfolio-grid1,
 .portfolio-grid2,
 .portfolio-grid3,
-.portfolio-grid4 {
+.portfolio-grid4,
+.portfolio-grid5 {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
     gap: 0.9rem;
@@ -419,7 +421,8 @@ portfolio-piece-header {
 
 .portfolio-grid2,
 .portfolio-grid3,
-.portfolio-grid4 {
+.portfolio-grid4,
+.portfolio-grid5 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     max-height: 23rem;
     overflow-y: auto;
@@ -429,7 +432,8 @@ portfolio-piece-header {
 
 .portfolio-grid2:focus-visible,
 .portfolio-grid3:focus-visible,
-.portfolio-grid4:focus-visible {
+.portfolio-grid4:focus-visible,
+.portfolio-grid5:focus-visible {
     outline: 3px solid var(--light-purple);
     outline-offset: -3px;
 }
@@ -437,7 +441,8 @@ portfolio-piece-header {
 .portfolio-grid1 > a,
 .portfolio-grid2 > a,
 .portfolio-grid3 > a,
-.portfolio-grid4 > a {
+.portfolio-grid4 > a,
+.portfolio-grid5 > a {
     min-width: 0;
 }
 
@@ -456,7 +461,8 @@ portfolio-piece-header {
 .portfolio-grid1 > a:focus-visible .portfolio-piece,
 .portfolio-grid2 > a:focus-visible .portfolio-piece,
 .portfolio-grid3 > a:focus-visible .portfolio-piece,
-.portfolio-grid4 > a:focus-visible .portfolio-piece {
+.portfolio-grid4 > a:focus-visible .portfolio-piece,
+.portfolio-grid5 > a:focus-visible .portfolio-piece {
     transform: translateY(-2px);
     border-color: var(--teal);
 }
@@ -524,11 +530,10 @@ portfolio-piece-header {
     text-align: center;
 }
 
+.portfolio-game-note,
 .portfolio-scroll-hint {
-    display: none;
     align-items: center;
     justify-content: center;
-    gap: 0.4rem;
     padding: 0.45rem 0.75rem;
     max-width: none;
     margin: 0.1rem calc(1rem + var(--gallery-scrollbar-gutter, 0px)) 0.75rem 1rem;
@@ -537,6 +542,15 @@ portfolio-piece-header {
     color: #6de0c2;
     font-size: 0.875rem;
     text-align: center;
+}
+
+.portfolio-game-note {
+    display: flex;
+}
+
+.portfolio-scroll-hint {
+    display: none;
+    gap: 0.4rem;
 }
 
 .portfolio-scroll-hint span {
@@ -936,15 +950,18 @@ portfolio-piece-header {
 
 .SoMe-container {
     display: flex;
+    flex-wrap: wrap;
     justify-content: center;
     gap: clamp(2rem, 8vw, 6rem);
+    row-gap: 1.5rem;
     padding: 2rem 1.5rem;
     border-top: 1px solid var(--line);
     background: rgb(18 21 23 / 72%);
     text-align: center;
 }
 
-.SoMe-links a {
+.SoMe-links a,
+.SoMe-itch-button {
     display: grid;
     justify-items: center;
     gap: 0.5rem;
@@ -964,7 +981,9 @@ portfolio-piece-header {
     transition: border-color 160ms ease, background-color 160ms ease, box-shadow 160ms ease, transform 160ms ease;
 }
 
-.SoMe-links a:hover img {
+.SoMe-links a:hover img,
+.SoMe-itch-button:hover img,
+.SoMe-itch-button:focus-visible img {
     transform: translateY(-2px);
     border-color: #9af0d7;
     background-color: #55d9b7;

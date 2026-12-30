@@ -20,6 +20,12 @@ class SocialLinks extends HTMLElement {
                         <p>ArtStation</p>
                     </a>
                 </div>
+                <div class="SoMe-links">
+                    <a class="SoMe-itch-button" href="https://xtremekiwi.itch.io/" target="_blank" rel="noopener noreferrer">
+                        <img src="img/itch-io-brands-solid-full.svg" alt="">
+                        <p>itch.io</p>
+                    </a>
+                </div>
             </section>
         `;
     }

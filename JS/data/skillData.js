@@ -34,7 +34,10 @@ export const skillGroups = [
             { name: "Git", level: 4 },
             { name: "SQL", level: 3 },
             { name: "HTTP", level: 4 },
-            { name: "GDScript", level: 2 },
+            { name: "GDScript", level: 3 },
+            { name: "Godot", level: 3 },
+            { name: "Unity", level: 2 },
+            { name: "C#", level: 2 },
             { name: "Azure", level: 2 }
         ]
     },

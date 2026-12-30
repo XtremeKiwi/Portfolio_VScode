@@ -10,6 +10,7 @@ const portfolioSkills = {
         "Premiere Pro", "After Effects", "DaVinci Resolve"
     ],
     products: ["Blender", "ZBrush", "Chitubox"],
+    games: ["Godot", "Unity", "Blender", "GDScript", "C#"],
     other: [
         "Photoshop", "Illustrator", "InDesign", "Vector", "Pixel", "Layout", "Mixcraft 9 (D.A.W)"
     ]
@@ -38,6 +39,25 @@ class PortfolioPieceContainer extends HTMLElement {
                         <p>
                             Et udvalg af websites, brugerflader og interaktive projekter fra studie- og selvstændigt arbejde.
                         </p>
+                    </div>
+                </section>
+
+                <section class="portfolio-wrapper portfolio-wrapper-secondary portfolio-wrapper-secondary--reverse"
+                    aria-labelledby="games-title">
+                    <div class="portfolio-secondary-content">
+                        <div class="portfolio-secondary-gallery">
+                            <h2 id="games-title">Spiludvikling</h2>
+                            <p class="portfolio-game-note">Kan spilles i browseren</p>
+                            <div class="portfolio-grid5" tabindex="0" role="region"
+                                aria-label="Eksempler på spiludvikling"></div>
+                            <p class="portfolio-scroll-hint">Rul ned i galleriet for at se flere projekter <span aria-hidden="true">↓</span></p>
+                        </div>
+                        <div class="portfolio-section-description">
+                            ${renderPortfolioSkills(portfolioSkills.games)}
+                            <p>
+                                Et udvalg af spilprojekter og de værktøjer, jeg bruger til at udvikle dem.
+                            </p>
+                        </div>
                     </div>
                 </section>
 

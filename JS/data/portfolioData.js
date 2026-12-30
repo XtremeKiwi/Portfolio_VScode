@@ -105,3 +105,17 @@ const portfolioPiece4 = [{
     alt: 'Dysphoria design miniatures',
     href: 'portfolioPiecesDir/dysphoriaMiniatures.html'
 }]
+
+// Spiludvikling //
+const portfolioPiece5 = [
+    {
+    name: 'Land of Shrooms',
+    img: '../img/portfolioImgs/landOfShrooms/Land of Shrooms cover.png',
+    alt: 'Land of Shrooms',
+    href: 'portfolioPiecesDir/landOfShrooms.html'
+},{
+    name: 'Funky Spacer',
+    img: '../img/portfolioImgs/funkySpacer/Screenshot 2026-12-30 201645.png',
+    alt: 'Funky Spacer',
+    href: 'portfolioPiecesDir/funkySpacer.html'
+    }]

@@ -326,6 +326,14 @@ portfolio-footer {
     width: min(620px, calc(100% - 3rem));
 }
 
+.portfolio-game-embed {
+    display: block;
+    width: min(1280px, calc(100% - 3rem));
+    height: auto;
+    margin: 1.5rem auto;
+    aspect-ratio: 1280 / 740;
+}
+
 .course-container {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr));
@@ -390,6 +398,12 @@ portfolio-footer {
 
 .footer-text a:hover {
     color: var(--teal);
+}
+
+@media (max-width: 760px) {
+    .portfolio-game-embed {
+        display: none;
+    }
 }
 
 @media (max-width: 640px) {
