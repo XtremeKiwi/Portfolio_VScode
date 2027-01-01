@@ -26,6 +26,7 @@ class PortfolioPieceHeader extends HTMLElement {
                     aria-hidden="true" inert>
                     <h2>Portefølje</h2>
                     <ul>
+                        <li><a href="${portfolioPrefix}smkWayfinding.html">SMK Wayfinding</a></li>
                         <li><a href="${portfolioPrefix}squidDigital.html">Squid Digital</a></li>
                         <li><a href="${portfolioPrefix}frontendGame.html">Frontend game</a></li>
                         <li><a href="${portfolioPrefix}homoware.html">Homoware</a></li>

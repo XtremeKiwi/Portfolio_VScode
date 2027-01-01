@@ -143,6 +143,9 @@ li {
 
 .portfolio-hero {
     position: relative;
+    min-height: 100vh;
+    min-height: 100svh;
+    border-bottom: 2px solid var(--teal);
 }
 
 .portfolio-hero > .about-me-background-video {

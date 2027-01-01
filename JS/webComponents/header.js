@@ -45,6 +45,7 @@ class PortfolioHeader extends HTMLElement {
                 <nav class="portfolio-menu-panel" id="portfolio-menu-panel" aria-label="Portfolio pieces" aria-hidden="true" inert>
                     <h2>Portefølje</h2>
                     <ul>
+                        <li><a href="./portfolioPiecesDir/smkWayfinding.html">SMK Wayfinding</a></li>
                         <li><a href="./portfolioPiecesDir/squidDigital.html">Squid Digital</a></li>
                         <li><a href="./portfolioPiecesDir/frontendGame.html">Frontend game</a></li>
                         <li><a href="./portfolioPiecesDir/homoware.html">Homoware</a></li>

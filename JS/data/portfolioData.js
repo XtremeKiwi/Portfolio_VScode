@@ -1,14 +1,14 @@
 //UI %% Webdev //
 const portfolioPiece1 = [{
+    name: 'SMK Wayfinding',
+    img: 'img/portfolioImgs/smkWayfinding/thumbnail-3-maleri.webp',
+    alt: 'SMK Wayfinding project thumbnail',
+    href: 'portfolioPiecesDir/smkWayfinding.html'
+    },{
     name: 'Squid Digital',
     img: 'img/portfolioImgs/squidDigital/SquidDigitalThumbnail2.webp',
     alt: 'Squid Digital',
     href: 'portfolioPiecesDir/squidDigital.html'
-    },{
-    name: 'Frontend game',
-    img: 'img/portfolioImgs/frontendGame/Screenshot 2026-11-24 205035.png',
-    alt: 'Frontend game',
-    href: 'portfolioPiecesDir/frontendGame.html'
     },{
     name: 'Homoware',
     img: 'img/portfolioImgs/Homoware/HomowareThumbnail2.webp',
@@ -18,8 +18,14 @@ const portfolioPiece1 = [{
     name: 'GradeAid',
     img: 'img/portfolioImgs/gradeAid/gradeAidThumbnail2.webp',
     alt: 'GradeAid',
-    href: 'portfolioPiecesDir/gradeAid.html'
-    },{
+    href: 'portfolioPiecesDir/gradeAid.html'}
+    // ,{
+    // name: 'Frontend game',
+    // img: 'img/portfolioImgs/frontendGame/Screenshot 2026-11-24 205035.png',
+    // alt: 'Frontend game',
+    // href: 'portfolioPiecesDir/frontendGame.html'
+    // },
+    ,{
     name: 'Fjordenes Bådebyggeri',
     img: 'img/portfolioImgs/fjordenesBådebyggeri/FjordenesBådebyggeriThumbnail2.webp',
     alt: 'Fjordenes bådebyggeri',
